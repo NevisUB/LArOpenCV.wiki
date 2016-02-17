@@ -1,4 +1,5 @@
-TrackShower: Goal is to be able to separate the two types of topologies below (shower and track respectively):
+TrackShower: Goal is to be able to separate the two types of topologies below (shower and track respectively):  
+
 [[ images/TrackShower/Electron.png ]] [[ images/TrackShower/Muon.png ]]
 
 To do this, exclude the "satellite" features (smaller, unmerged clusters) and focus on the body of the object. Various parameters of the contour and its bounding box were examined for track-shower separation potential. Below are some failed parameter combinations (there are many other failed combinations of these params that are unlisted):
