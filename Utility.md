@@ -1,4 +1,5 @@
-TrackShower: Goal is to be able to separate the two types of topologies below (shower and track respectively):  
+TrackShower:  
+Goal is to be able to separate the two types of topologies below (shower and track respectively):  
 
   [[ images/TrackShower/Electron.png ]]       [[ images/TrackShower/Muon.png ]]
 
