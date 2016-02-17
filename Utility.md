@@ -12,6 +12,6 @@ The approach taken by this algorithm is to store the max and min width of a cont
 The separation power of these MaxWidth / MinWidth is shown below:  
 [[ images/TrackShower/MaxMinWidth.png ]]
 
-Above ratio 3, this currently gives us 88% of shower sample and 18% of track sample.  We want to do better--potential future improvements include incorporating PCA analysis.  
+For MaxWidth / MinWidth > 3, we snag 88% of shower sample and 18% of track sample.  We want to do better--potential future improvements include incorporating PCA analysis (e.g. branching).  
 
 PCASegmentation
