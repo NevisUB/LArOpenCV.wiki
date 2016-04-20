@@ -5,7 +5,7 @@
 * [Filtering](https://github.com/NevisUB/LArOpenCV/wiki/Filtering)
 * [Matching](https://github.com/NevisUB/LArOpenCV/wiki/Matching)
 * [Merging](https://github.com/NevisUB/LArOpenCV/wiki/Merging)
-* [Start point](https://github.com/NevisUB/LArOpenCV/wiki/StartPoint)
+* [Start point](https://github.com/NevisUB/LArOpenCV/wiki/Start-Point)
 * [Utility](https://github.com/NevisUB/LArOpenCV/wiki/Utility)
 
 [[images/framework.png]]
