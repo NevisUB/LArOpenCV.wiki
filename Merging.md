@@ -1,3 +1,6 @@
 ###SatelliteMerge
 
-[[images/satellitemerge.png]]
+[[ images/satellitemerge.png ]]
+
+###StartEndMerge
+[[ images/startendmerge.png ]]
