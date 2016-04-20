@@ -4,6 +4,7 @@
 * Merging
 * Matching
 * Utility
+* Direction
 
 [[images/framework.png]]
 
