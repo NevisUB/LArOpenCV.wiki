@@ -1,4 +1,4 @@
-TrackShower:  
+### TrackShower
 Goal is to be able to separate the two types of topologies below (shower and track respectively):  
 
   [[ images/TrackShower/Electron.png ]]       [[ images/TrackShower/Muon.png ]]
@@ -13,4 +13,7 @@ This algorithm calculates the max and min width of a contour along the length of
 and then divides them (MaxWidth/MinWidth), as shown below:  
 [[ images/TrackShower/MaxMinWidth.png ]]
 
-For MaxWidth / MinWidth > 3, we snag 88% of shower sample and 18% of track sample.  We want to do better--potential future improvements include incorporating PCA analysis (e.g. branching).  
+For MaxWidth / MinWidth > 3, we snag 88% of shower sample and 18% of track sample.  We want to do better--potential future improvements include incorporating PCA analysis (e.g. branching).
+
+### PCA
+[[ images/PCA.png ]]
