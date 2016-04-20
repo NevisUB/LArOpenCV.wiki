@@ -14,5 +14,3 @@ and then divides them (MaxWidth/MinWidth), as shown below:
 [[ images/TrackShower/MaxMinWidth.png ]]
 
 For MaxWidth / MinWidth > 3, we snag 88% of shower sample and 18% of track sample.  We want to do better--potential future improvements include incorporating PCA analysis (e.g. branching).  
-
-PCASegmentation
