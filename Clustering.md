@@ -7,6 +7,7 @@ Clustering in OpenCV is based on objects called "contours". Give a collection of
 
 ## SBCluster
 Dilate, blur, then threshold the image converting to a binary image, run contour finding
+[[images/sbcluster.png]]
 
 ## TCluster:  
 Poor naming choice -- "T" stands for "Threshold". This algorithm takes a down-sampled image (number of x,y bins are user settable) from LArDownImage. Then, it applies OpenCV blur and thresholding:  
