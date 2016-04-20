@@ -1,11 +1,12 @@
 **LArOpenCV** is an interface for Liquid Argon TPC with the image processing toolkit [OpenCV](opencv.org).
 
 * Clustering
-* Merging
-* Matching
-* Utility
 * Direction
 * Filtering
+* Matching
+* Merging
+* Start point
+* Utility
 
 [[images/framework.png]]
 
