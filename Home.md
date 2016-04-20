@@ -1,3 +1,13 @@
+**LArOpenCV** is an interface for Liquid Argon TPC with the image processing toolkit [OpenCV](opencv.org).
+
+* Clustering
+* Merging
+* Matching
+* Utility
+
+[[images/framework.png]]
+
+
 ###Rory Gilmore in Two Lines
 `rory = cv2.imread("rory.jpg",cv2.IMREAD_GRAYSCALE)`
 
