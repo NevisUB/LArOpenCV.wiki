@@ -1,8 +1,14 @@
-Clustering in OpenCV is based on objects called "contours"
+# Clustering
+Clustering in OpenCV is based on objects called "contours". Give a collection of pixels, the standard contour finding algorithm relies on gradients in 8-bit single channel images, possibly assisted by an edge detector such as Canny, to define boundaries. Contours are a useful tool for 
 
-SBCluster
+* shape analysis... _what does it look like_.
+* object detection... _where is it_.
+* possible recognition... _what is it_.
 
-TCluster:  
+## SBCluster
+Dilate, blur, then threshold the image converting to a binary image, run contour finding
+
+## TCluster:  
 Poor naming choice -- "T" stands for "Threshold". This algorithm takes a down-sampled image (number of x,y bins are user settable) from LArDownImage. Then, it applies OpenCV blur and thresholding:  
 
 [[ images/TCluster_Blur_Thresh.png ]]  
