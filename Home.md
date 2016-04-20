@@ -5,6 +5,7 @@
 * Matching
 * Utility
 * Direction
+* Filtering
 
 [[images/framework.png]]
 
