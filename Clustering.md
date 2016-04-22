@@ -1,5 +1,5 @@
 # Clustering
-Clustering in OpenCV is based on objects called "contours". Give a collection of pixels, the standard contour finding algorithm relies on gradients in 8-bit single channel images, possibly assisted by an edge detector such as Canny, to define boundaries. Contours are a useful tool for 
+Clustering in OpenCV is based on objects called "contours". Given a collection of pixels, the standard contour finding algorithm relies on gradients in 8-bit single channel images, possibly assisted by an edge detector such as Canny, to define boundaries. Contours are a useful tool for 
 
 * shape analysis... _what does it look like_.
 * object detection... _where is it_.
